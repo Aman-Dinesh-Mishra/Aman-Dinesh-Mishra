@@ -73,24 +73,23 @@
 - <a href="https://github.com/Aman-Dinesh-Mishra/Ghost"><img src="https://img.shields.io/badge/Ghost_AI-FF007F?style=for-the-badge&logo=github&logoColor=white" alt="Ghost AI" /></a> — AI meeting assistant converting transcripts into structured summaries, decisions, action items, and analytics (`MERN` · `FastAPI` · `Hugging Face`).
 - <a href="https://strideai.onrender.com"><img src="https://img.shields.io/badge/StrideAI-FFD700?style=for-the-badge&logo=googlechrome&logoColor=090A0F" alt="StrideAI" /></a> — Full-stack resume builder with live template previews and instant ATS-friendly PDF export (`MongoDB` · `Express` · `React` · `Node.js`).
 ## GitHub Analytics
-## GitHub Analytics
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
+    <img width="48%" alt="GitHub Stats" src="./profile-summary-card-output/github/3-stats.svg" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+    <img width="48%" alt="Most Used Languages" src="./profile-summary-card-output/github/2-most-commit-language.svg" />
+  </picture>
+</p>
 
-<div align="center">
-  <table>
-    <tr>
-      <td bgcolor="#090A0F" align="center" width="760">
-        <br/>
-        <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Aman-Dinesh-Mishra&show_icons=true&bg_color=090A0F&title_color=00F3FF&icon_color=39FF14&text_color=E6EDF3&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-        <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aman-Dinesh-Mishra&layout=compact&bg_color=090A0F&title_color=00F3FF&text_color=E6EDF3&hide_border=true" alt="Top Languages" />
-        <br/><br/>
-        <img width="78%" src="https://streak-stats.demolab.com?user=Aman-Dinesh-Mishra&background=090A0F&ring=00F3FF&fire=FF007F&currStreakLabel=39FF14&sideLabels=E6EDF3&dates=7D8590&hide_border=true" alt="GitHub Streak" />
-        <br/><br/>
-        <img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aman-Dinesh-Mishra&bg_color=090A0F&color=00F3FF&line=39FF14&point=FF007F&area=true&area_color=00F3FF&hide_border=true" alt="Contribution Graph" />
-        <br/><br/>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+    <img width="60%" alt="Profile Details" src="./profile-summary-card-output/github/0-profile-details.svg" />
+  </picture>
+</p>
 
 ## Let's Connect
 
