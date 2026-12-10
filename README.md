@@ -1,8 +1,7 @@
-<h1 align="center">Aman Mishra</h1>
-
-<p align="center">
-  <b>AI &amp; Full-Stack Software Engineer</b>
-</p>
+<h1 align="center">
+  Aman Mishra<br />
+  AI &amp; Full-Stack Software Engineer
+</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=00F3FF&center=true&vCenter=true&width=640&lines=Building+Deterministic+RAG+%26+AI+Pipelines;Architecting+Type-Safe+Full-Stack+Systems;B.Tech+AI+%26+Data+Science+%7C+Open+to+Roles" alt="Typing introduction" />
@@ -72,10 +71,12 @@
 - <a href="https://github.com/Aman-Dinesh-Mishra/-EV-Vehicle-Charging-Demand-Prediction"><img src="https://img.shields.io/badge/EV_Demand_ML-39FF14?style=for-the-badge&logo=github&logoColor=090A0F" alt="EV Charging Demand Prediction" /></a> — Machine learning pipeline forecasting EV charging demand with feature engineering that improved accuracy by 15% (`Python` · `Pandas` · `Scikit-Learn` · `REST API`).
 - <a href="https://github.com/Aman-Dinesh-Mishra/Ghost"><img src="https://img.shields.io/badge/Ghost_AI-FF007F?style=for-the-badge&logo=github&logoColor=white" alt="Ghost AI" /></a> — AI meeting assistant converting transcripts into structured summaries, decisions, action items, and analytics (`MERN` · `FastAPI` · `Hugging Face`).
 - <a href="https://strideai.onrender.com"><img src="https://img.shields.io/badge/StrideAI-FFD700?style=for-the-badge&logo=googlechrome&logoColor=090A0F" alt="StrideAI" /></a> — Full-stack resume builder with live template previews and instant ATS-friendly PDF export (`MongoDB` · `Express` · `React` · `Node.js`).
-## GitHub Analytics
-<img  src="./stats/stats.svg" />
-<img src="./stats/streak.svg" />
-<img src="./stats/langs.svg" />
+## GitHub Stats
+
+<p align="center">
+  <img alt="GitHub Streak" src="./stats/streak.svg" width="58%" />
+  <img alt="Most Used Languages" src="./stats/langs.svg" width="38%" />
+</p>
 
 ## Let's Connect
 
