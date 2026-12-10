@@ -2,41 +2,48 @@ name: Refresh stats cards
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  fetch:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download cards
+      - name: Create output folder
+        run: mkdir -p stats
+
+      - name: Generate stats card
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=dark
+          path: stats/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate languages card
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=dark
+          path: stats/langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Download streak card
         run: |
-          mkdir -p stats
-          U=Aman-Dinesh-Mishra
-
-          fetch() {
-            out="$1"; url="$2"
-            curl -fsSL --max-time 60 "$url" -o tmp.svg || { echo "failed: $out"; return 0; }
-            if head -c 1000 tmp.svg | grep -q "<svg" && ! grep -qi "something went wrong" tmp.svg; then
-              mv tmp.svg "$out"
-            else
-              echo "bad response, keeping old file: $out"
-            fi
-          }
-
-          fetch stats/stats.svg  "https://github-readme-stats.vercel.app/api?username=$U&theme=dark"
-          fetch stats/streak.svg "https://streak-stats.demolab.com?user=$U&theme=dark"
-          fetch stats/langs.svg  "https://github-readme-stats.vercel.app/api/top-langs/?username=$U&layout=compact&theme=dark"
+          curl -fsSL --max-time 60 "https://streak-stats.demolab.com?user=${{ github.repository_owner }}&theme=dark" -o tmp.svg \
+            && head -c 1000 tmp.svg | grep -q "<svg" \
+            && mv tmp.svg stats/streak.svg \
+            || echo "streak download failed, keeping old file"
 
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats
+          git add stats/*.svg
           git diff --cached --quiet || git commit -m "Update stats cards"
           git push
