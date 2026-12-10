@@ -73,23 +73,9 @@
 - <a href="https://github.com/Aman-Dinesh-Mishra/Ghost"><img src="https://img.shields.io/badge/Ghost_AI-FF007F?style=for-the-badge&logo=github&logoColor=white" alt="Ghost AI" /></a> — AI meeting assistant converting transcripts into structured summaries, decisions, action items, and analytics (`MERN` · `FastAPI` · `Hugging Face`).
 - <a href="https://strideai.onrender.com"><img src="https://img.shields.io/badge/StrideAI-FFD700?style=for-the-badge&logo=googlechrome&logoColor=090A0F" alt="StrideAI" /></a> — Full-stack resume builder with live template previews and instant ATS-friendly PDF export (`MongoDB` · `Express` · `React` · `Node.js`).
 ## GitHub Analytics
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
-    <img width="48%" alt="GitHub Stats" src="./profile-summary-card-output/github/3-stats.svg" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-    <img width="48%" alt="Most Used Languages" src="./profile-summary-card-output/github/2-most-commit-language.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
-    <img width="60%" alt="Profile Details" src="./profile-summary-card-output/github/0-profile-details.svg" />
-  </picture>
-</p>
+<img  src="./stats/stats.svg" />
+<img src="./stats/streak.svg" />
+<img src="./stats/langs.svg" />
 
 ## Let's Connect
 
