@@ -1,0 +1,42 @@
+name: Refresh stats cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download cards
+        run: |
+          mkdir -p stats
+          U=Aman-Dinesh-Mishra
+
+          fetch() {
+            out="$1"; url="$2"
+            curl -fsSL --max-time 60 "$url" -o tmp.svg || { echo "failed: $out"; return 0; }
+            if head -c 1000 tmp.svg | grep -q "<svg" && ! grep -qi "something went wrong" tmp.svg; then
+              mv tmp.svg "$out"
+            else
+              echo "bad response, keeping old file: $out"
+            fi
+          }
+
+          fetch stats/stats.svg  "https://github-readme-stats.vercel.app/api?username=$U&theme=dark"
+          fetch stats/streak.svg "https://streak-stats.demolab.com?user=$U&theme=dark"
+          fetch stats/langs.svg  "https://github-readme-stats.vercel.app/api/top-langs/?username=$U&layout=compact&theme=dark"
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats
+          git diff --cached --quiet || git commit -m "Update stats cards"
+          git push
