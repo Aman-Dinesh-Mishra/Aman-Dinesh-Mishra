@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aman-mishra.onrender.com"><img src="https://img.shields.io/badge/PORTFOLIO-00F3FF?style=for-the-badge&logo=googlechrome&logoColor=090A0F" alt="Portfolio" height="28" /></a><a href="https://github.com/Aman-Dinesh-Mishra"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="28" /></a><a href="https://www.linkedin.com/in/your-linkedin-username"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a><a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/EMAIL_ME-FF007F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="28" /></a>
+  <a href="https://aman-mishra.onrender.com"><img src="https://img.shields.io/badge/PORTFOLIO-00F3FF?style=for-the-badge&logo=googlechrome&logoColor=090A0F" alt="Portfolio" height="28" /></a><a href="https://github.com/Aman-Dinesh-Mishra"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="28" /></a><a href="https://www.linkedin.com/in/aman-mishra-6158a9308"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a>
 </p>
 
 ## Profile
@@ -19,7 +19,7 @@
       <td bgcolor="#090A0F" align="left">
         <code>&nbsp;🔴 🟡 🟢 &nbsp;&nbsp;aman@dev:</code>
         <br/>
-        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2000&pause=700&color=39FF14&background=090A0F&center=false&vCenter=true&multiline=true&repeat=true&width=740&height=210&lines=%E2%9D%AF+aman%40dev%3A~%24+whoami+--verbose;%C2%A0%C2%A0Aman+Mishra+%7C+B.Tech+AI+%26+Data+Science+%7C+Full-Stack+%26+AI+Engineer;%E2%9D%AF+aman%40dev%3A~%24+cat+.%2Ffocus.txt;%C2%A0%C2%A0%E2%86%92+Shipping+citation-backed+RAG+(Paplet)%2C+REST+APIs+%26+vector+search;%E2%9D%AF+aman%40dev%3A~%24+echo+%24STATUS;%C2%A0%C2%A0%E2%97%8F+Open+to+Software+Engineer+%26+AI+Engineer+opportunities" alt="Sequential Terminal Bio" />
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2000&pause=700&color=39FF14&background=090A0F&center=false&vCenter=true&multiline=true&repeat=true&width=625&height=210&lines=%E2%9D%AF+aman%40dev%3A~%24+whoami+--verbose;%C2%A0%C2%A0Aman+Mishra+%7C+B.Tech+AI+%26+Data+Science+%7C+Full-Stack+%26+AI+Engineer;%E2%9D%AF+aman%40dev%3A~%24+cat+.%2Ffocus.txt;%C2%A0%C2%A0%E2%86%92+Shipping+citation-backed+RAG+(Paplet)%2C+REST+APIs+%26+vector+search;%E2%9D%AF+aman%40dev%3A~%24+echo+%24STATUS;%C2%A0%C2%A0%E2%97%8F+Open+to+Software+Engineer+%26+AI+Engineer+opportunities" alt="Sequential Terminal Bio" />
       </td>
     </tr>
   </table>
@@ -30,34 +30,34 @@
 <div align="center">
   <table>
     <tr>
-      <td bgcolor="#090A0F" width="380" valign="top">
+      <td bgcolor="#090A0F" width="300" valign="top">
         <b><code>Languages</code></b><br/><br/>
         <img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" />
       </td>
-      <td bgcolor="#090A0F" width="380" valign="top">
+      <td bgcolor="#090A0F" width="300" valign="top">
         <b><code>AI &amp; ML</code></b><br/><br/>
         <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/RAG-00F3FF?style=for-the-badge&logoColor=090A0F" /><br/>
+        <img src="https://img.shields.io/badge/RAG-00F3FF?style=for-the-badge&logoColor=090A0F" />
+        <img src="https://img.shields.io/badge/Embeddings-FF007F?style=for-the-badge&logoColor=white" /><br/>
         <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-        <img src="https://img.shields.io/badge/Embeddings-FF007F?style=for-the-badge&logoColor=white" />
       </td>
     </tr>
     <tr>
-      <td bgcolor="#090A0F" width="380" valign="top">
+      <td bgcolor="#090A0F" width="300" valign="top">
         <b><code>Frontend</code></b><br/><br/>
         <img src="https://skillicons.dev/icons?i=react,html,css,vite&theme=dark" />
       </td>
-      <td bgcolor="#090A0F" width="380" valign="top">
-        <b><code>Backend &amp; APIS</code></b><br/><br/>
+      <td bgcolor="#090A0F" width="300" valign="top">
+        <b><code>Backend &amp; APIs</code></b><br/><br/>
         <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
       </td>
     </tr>
     <tr>
-      <td bgcolor="#090A0F" width="380" valign="top">
+      <td bgcolor="#090A0F" width="300" valign="top">
         <b><code>Databases &amp; Cloud</code></b><br/><br/>
-        <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,docker,render&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,docker,render&theme=dark&perline=3" />
       </td>
-      <td bgcolor="#090A0F" width="380" valign="top">
+      <td bgcolor="#090A0F" width="300" valign="top">
         <b><code>Dev Tools</code></b><br/><br/>
         <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
       </td>
@@ -71,19 +71,18 @@
 - <a href="https://github.com/Aman-Dinesh-Mishra/-EV-Vehicle-Charging-Demand-Prediction"><img src="https://img.shields.io/badge/EV_Demand_ML-39FF14?style=for-the-badge&logo=github&logoColor=090A0F" alt="EV Charging Demand Prediction" /></a> — Machine learning pipeline forecasting EV charging demand with feature engineering that improved accuracy by 15% (`Python` · `Pandas` · `Scikit-Learn` · `REST API`).
 - <a href="https://github.com/Aman-Dinesh-Mishra/Ghost"><img src="https://img.shields.io/badge/Ghost_AI-FF007F?style=for-the-badge&logo=github&logoColor=white" alt="Ghost AI" /></a> — AI meeting assistant converting transcripts into structured summaries, decisions, action items, and analytics (`MERN` · `FastAPI` · `Hugging Face`).
 - <a href="https://strideai.onrender.com"><img src="https://img.shields.io/badge/StrideAI-FFD700?style=for-the-badge&logo=googlechrome&logoColor=090A0F" alt="StrideAI" /></a> — Full-stack resume builder with live template previews and instant ATS-friendly PDF export (`MongoDB` · `Express` · `React` · `Node.js`).
+
 ## GitHub Stats
 
 <p align="center">
-  <img alt="GitHub Streak" src="./stats/streak.svg" width="58%" />
-  <img alt="Most Used Languages" src="./stats/langs.svg" width="38%" />
+  <img alt="GitHub Streak" src="./stats/streak.svg" width="495" />
+  <img alt="Most Used Languages" src="./stats/langs.svg" width="300" />
 </p>
 
 ## Let's Connect
 
-
 <p align="center">
   <a href="https://aman-mishra.onrender.com"><img src="https://img.shields.io/badge/PORTFOLIO-00F3FF?style=for-the-badge&logo=googlechrome&logoColor=090A0F" alt="Portfolio" /></a>
   <a href="https://github.com/Aman-Dinesh-Mishra"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/your-linkedin-username"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/EMAIL-FF007F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/aman-mishra-6158a9308"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
